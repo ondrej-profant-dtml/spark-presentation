@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+__marimo__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+spark.pdf
+spark.html
+marp

@@ -1,0 +1,11 @@
+[project]
+name = "pyvo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<=3.14"
+dependencies = [
+    "marimo[recommended]===0.23.0",
+    #"pysail>=0.6.0",
+    #"pyspark>=4.1.1"
+]

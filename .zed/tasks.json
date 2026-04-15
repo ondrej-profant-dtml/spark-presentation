@@ -1,0 +1,58 @@
+[
+  {
+    "label": "1 Run presentation",
+    "command": "marp -s .",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "shell": {
+      "program": "sh",
+    },
+    "show_summary": true,
+    "show_command": true,
+    "tags": ["server"],
+  },
+  {
+    "label": "2 Run marimo",
+    "command": "uv run marimo",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "shell": {
+      "program": "sh",
+    },
+    "show_summary": true,
+    "show_command": true,
+    "tags": ["server"],
+  },
+  {
+    "label": "3 Build presentation html",
+    "command": "marp --theme assets/dtml.css spark.md",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "shell": {
+      "program": "sh",
+    },
+    "show_summary": true,
+    "show_command": true,
+    "tags": ["export", "html"],
+  },
+  {
+    "label": "4 Build presentation pdf",
+    "command": "marp --theme assets/dtml.css --pdf --browser-timeout 130 spark.md",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "shell": {
+      "program": "sh",
+    },
+    "show_summary": true,
+    "show_command": true,
+    "tags": ["export", "pdf"],
+  },
+]
